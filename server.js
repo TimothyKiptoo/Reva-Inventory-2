@@ -1,8 +1,10 @@
+
 const http = require("http");
 const os = require("os");
 const express = require("express");
 const path = require("path");
 const cors = require("cors");
+const defaults = require("./config/defaults");
 
 const { connectDatabase } = require("./config/database");
 const { seedInitialData } = require("./services/bootstrapService");
